@@ -3912,5 +3912,35 @@
     "signatura": "SMET-0127",
     "palabras": 198,
     "retrato": false
+  },
+  {
+    "noche": "2026-11-29",
+    "palo": "A",
+    "carta": "A29",
+    "estado": "E9",
+    "modificador": null,
+    "prohibidas": [
+      "sangre",
+      "muro",
+      "laberinto"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P14",
+    "recortada": true,
+    "aprendidas": [
+      "sangre",
+      "muro"
+    ],
+    "esquirla": "El diamante del Duque pesa más. Trufas rancias. Ya disparan en oriental; gritan sin gracia, casi como yo ahora mismo. El camarero sonríe demasiado… mi voz baja suena clara: ¿Qué hace ese sonido bajo el corsé?",
+    "signatura": "SMET-0128",
+    "palabras": 251,
+    "retrato": true
   }
 ]
