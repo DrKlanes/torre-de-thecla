@@ -3942,5 +3942,40 @@
     "signatura": "SMET-0128",
     "palabras": 251,
     "retrato": true
+  },
+  {
+    "noche": "2026-11-30",
+    "palo": "A",
+    "carta": "A17",
+    "estado": "E8",
+    "modificador": null,
+    "prohibidas": [
+      "dedos",
+      "maldito",
+      "gusanos"
+    ],
+    "violadas": [
+      "maldito"
+    ],
+    "senal": "clara",
+    "temperatura": 1.19,
+    "eco": "SMET-0034",
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "crecida",
+    "puerta": "P10",
+    "corte": true,
+    "eco_frase": "Es una idiotez porque sé qué sucederá.",
+    "lucidez": true,
+    "crecida": true,
+    "aprendidas": [
+      "dedos",
+      "maldito"
+    ],
+    "esquirla": "La taza rebosa mierda amarilla; Finch se esfumó entre cristales rotos. Niebla salada en los dientes. El cuchillo desafilado cortó el pelo, luego vino sangre…",
+    "signatura": "SMET-0129",
+    "palabras": 280,
+    "retrato": true
   }
 ]
