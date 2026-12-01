@@ -3977,5 +3977,38 @@
     "signatura": "SMET-0129",
     "palabras": 280,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-01",
+    "palo": "D",
+    "carta": "D22",
+    "estado": "E29",
+    "modificador": "breve",
+    "prohibidas": [
+      "vomitar",
+      "grito",
+      "oscuridad"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P3",
+    "lugar": [
+      "L5"
+    ],
+    "recortada": true,
+    "aprendidas": [
+      "vomitar",
+      "grito"
+    ],
+    "esquirla": "...mamá, ¿estás? el número… 521… ya lo olvidé otra vez; qué tonta soy. frío en la leche, como un perro mojado. quiero tetas calientes y patata china con gamba por teléfono… o era mi ex… no sé: solo arde aquí dentro, joder.",
+    "signatura": "SMET-0130",
+    "palabras": 70,
+    "retrato": false
   }
 ]
