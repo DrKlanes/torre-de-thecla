@@ -4010,5 +4010,40 @@
     "signatura": "SMET-0130",
     "palabras": 70,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-02",
+    "palo": "B",
+    "carta": "B3",
+    "estado": "E45",
+    "modificador": null,
+    "prohibidas": [
+      "dedos",
+      "luz",
+      "alma"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": "SMET-0112",
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P20",
+    "lugar": [
+      "L8"
+    ],
+    "feo": true,
+    "recortada": true,
+    "eco_frase": "La piedra no tiene memoria como las personas: ella solo existe en sus propios pliegues húmedos.",
+    "aprendidas": [
+      "dedos",
+      "luz"
+    ],
+    "esquirla": "Leones viejos en el pasillo mojado; calcetines podridos y la vecina desmayada con los audífonos… El puto óxido me despertó boca abajo justo antes del cuarto cuatro-A. No recuerdo nada más, solo este sabor asqueroso pegándose a las paredes.",
+    "signatura": "SMET-0131",
+    "palabras": 88,
+    "retrato": false
   }
 ]
