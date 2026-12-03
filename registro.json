@@ -4045,5 +4045,39 @@
     "signatura": "SMET-0131",
     "palabras": 88,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-03",
+    "palo": "B",
+    "carta": "B7",
+    "estado": "E10",
+    "modificador": null,
+    "prohibidas": [
+      "muro",
+      "vomitar",
+      "pesadilla"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T6",
+      "T2",
+      "T16"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P12",
+    "feo": true,
+    "aprendidas": [
+      "muro",
+      "vomitar"
+    ],
+    "esquirla": "La mano en su boca… mi pulgar raspando hasta ver la lengua reventar y el sudor saliendo por todos lados mientras le decían «calma» sin dejar de apretar más fuerte porque sabía que al fin era eso: un truco para hacerla callar, nada sagrado.",
+    "signatura": "SMET-0132",
+    "palabras": 130,
+    "retrato": false
   }
 ]
