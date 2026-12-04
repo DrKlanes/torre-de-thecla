@@ -390,5 +390,13 @@
     "v": -1,
     "desde": "SMET-0132",
     "senal": "abisal"
+  },
+  "A27": {
+    "f": 1,
+    "m": 5,
+    "b": 8,
+    "v": -1,
+    "desde": "SMET-0133",
+    "senal": "abisal"
   }
 }

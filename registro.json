@@ -4079,5 +4079,39 @@
     "signatura": "SMET-0132",
     "palabras": 130,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-04",
+    "palo": "A",
+    "carta": "A27",
+    "estado": "E43",
+    "modificador": null,
+    "prohibidas": [
+      "sangre",
+      "eterno",
+      "torre"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P11",
+    "feo": true,
+    "recortada": true,
+    "aprendidas": [
+      "sangre",
+      "eterno"
+    ],
+    "corregidas": [
+      "sangre"
+    ],
+    "esquirla": "El chico nuevo trajo ortigas podridas con el cilantro roto. Ahora hay moho morado en mis dedos que da calor húmedo, pero no hace daño… todavía. Las hormigas huyeron. Ya se cansaron del mostrador.",
+    "signatura": "SMET-0133",
+    "palabras": 157,
+    "retrato": true
   }
 ]
