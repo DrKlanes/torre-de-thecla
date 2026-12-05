@@ -4113,5 +4113,38 @@
     "signatura": "SMET-0133",
     "palabras": 157,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-05",
+    "palo": "A",
+    "carta": "A33",
+    "estado": "E27",
+    "modificador": "V3",
+    "prohibidas": [
+      "grito",
+      "vomitar",
+      "infierno"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T19",
+      "T12"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P8",
+    "feo": true,
+    "aprendidas": [
+      "grito",
+      "vomitar"
+    ],
+    "esquirla": "Los dedos rotos contra el marfil húmedo... carne pegada a huesos hundidos bajo mis costillas; ese eco sin nombre que te parte al tocar… No hay sangre suficiente, solo hambre agrio hasta que ya no respiras, siempre la herida abriéndose más lejos porque tú también muerdes.",
+    "signatura": "SMET-0134",
+    "palabras": 106,
+    "retrato": true
   }
 ]
