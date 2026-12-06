@@ -4146,5 +4146,42 @@
     "signatura": "SMET-0134",
     "palabras": 106,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-06",
+    "palo": "X",
+    "carta": "POLIZON",
+    "estado": "E16",
+    "modificador": null,
+    "prohibidas": [
+      "sala",
+      "alma",
+      "luz"
+    ],
+    "violadas": [
+      "luz"
+    ],
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": true,
+    "aliento": "medio",
+    "puerta": "P18",
+    "lugar": [
+      "L7"
+    ],
+    "recortada": true,
+    "voz_inventada": "gruñido ronco y lento; exige ser comida antes de abrir; sangra sudor helado",
+    "aprendidas": [
+      "sala",
+      "alma"
+    ],
+    "carta_inventada": "La llave oxida en el cuello, una niña desdentada todavía aferrada al metal como un feto muerto",
+    "esquirla": "Metal en la garganta pesa tierra mojada. Gruño abrirme; hambre primera vez saberlo. Comida antes del óxido roto, armadura casi cristal vacío… ¿Cuánto falta? Conté dos: murió ahí. Uno más, menos… solo eso.",
+    "signatura": "SMET-0135",
+    "palabras": 194,
+    "retrato": false
   }
 ]
