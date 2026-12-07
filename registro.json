@@ -4183,5 +4183,40 @@
     "signatura": "SMET-0135",
     "palabras": 194,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-07",
+    "palo": "A",
+    "carta": "A21",
+    "estado": "E11",
+    "modificador": "V2",
+    "prohibidas": [
+      "dedos",
+      "muro",
+      "pesadilla"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P14",
+    "lugar": [
+      "L9"
+    ],
+    "aprendidas": [
+      "dedos",
+      "muro"
+    ],
+    "corregidas": [
+      "muro"
+    ],
+    "esquirla": "La fiesta está podrida adentro; ya quiero estar muerta otra vez. La raíz debajo respira mierda en mis ojos… Gracias para nada, porque no queda nada excepto esta peste mojada. Quiero gritar hasta que se caigan los huesos y el silencio barato se pudra…",
+    "signatura": "SMET-0136",
+    "palabras": 151,
+    "retrato": true
   }
 ]
