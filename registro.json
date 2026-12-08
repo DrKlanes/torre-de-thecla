@@ -4218,5 +4218,39 @@
     "signatura": "SMET-0136",
     "palabras": 151,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-08",
+    "palo": "A",
+    "carta": "A9",
+    "estado": "E53",
+    "modificador": null,
+    "prohibidas": [
+      "huesos",
+      "dientes",
+      "sangre"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 2.51,
+    "eco": "SMET-0120",
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P20",
+    "lugar": [
+      "L3",
+      "L8"
+    ],
+    "eco_frase": "A cojones no, joder, nunca tuve ninguno y eso ya dice mucho ¿No creéis?",
+    "aprendidas": [
+      "huesos",
+      "dientes"
+    ],
+    "esquirla": "La torre ignora mis letanías rotas en latín astillado… luz viscosa entre mundos, memoria rota sin nombre ni fecha.",
+    "signatura": "SMET-0137",
+    "palabras": 91,
+    "retrato": true
   }
 ]
