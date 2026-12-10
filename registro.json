@@ -4286,5 +4286,40 @@
     "signatura": "SMET-0138",
     "palabras": 45,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-10",
+    "palo": "X",
+    "carta": "POLIZON",
+    "estado": "E4",
+    "modificador": "breve",
+    "prohibidas": [
+      "dientes",
+      "sangre",
+      "luz"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 2.35,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P7",
+    "lugar": [
+      "L3"
+    ],
+    "corte": true,
+    "voz_inventada": "vibración sin boca; cada sílaba es una punzada helada; habla con la ausencia de aire",
+    "aprendidas": [
+      "dientes",
+      "sangre"
+    ],
+    "carta_inventada": "La grieta en el ojo izquierdo del ángel caído, ahora vacío desde dentro",
+    "esquirla": "La baldosa suelta… casi en lo alto entre mi rodilla y las costillas. La arranqué húmeda. Frío aquí abajo; el aire más denso que fuera te araña la garganta. No hay hielo, solo piedra y barro pesado respirando como si no hubiera mañana.",
+    "signatura": "SMET-0139",
+    "palabras": 62,
+    "retrato": false
   }
 ]
