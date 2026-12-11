@@ -4321,5 +4321,39 @@
     "signatura": "SMET-0139",
     "palabras": 62,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-11",
+    "palo": "A",
+    "carta": "A43",
+    "estado": "E32",
+    "modificador": null,
+    "prohibidas": [
+      "eterno",
+      "huesos",
+      "torre"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P16",
+    "lugar": [
+      "L10"
+    ],
+    "boca": true,
+    "recortada": true,
+    "aprendidas": [
+      "eterno",
+      "huesos"
+    ],
+    "esquirla": "El barniz huele a bilis, quiero rasguñarles la vista con una paleta y vomitar diamantes sobre sus manos de seda. La decadencia que respiramos juntos apesta a dinero… Los cerdos grasientos se ríen resecos: su sangre en escultura si pudiera embutirla ahí dentro.",
+    "signatura": "SMET-0140",
+    "palabras": 229,
+    "retrato": true
   }
 ]
