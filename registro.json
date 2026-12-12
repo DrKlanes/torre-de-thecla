@@ -4355,5 +4355,40 @@
     "signatura": "SMET-0140",
     "palabras": 229,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-12",
+    "palo": "A",
+    "carta": "A30",
+    "estado": "E3",
+    "modificador": "breve",
+    "prohibidas": [
+      "muro",
+      "maldito",
+      "grito"
+    ],
+    "violadas": null,
+    "senal": "clara",
+    "temperatura": 1.04,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P17",
+    "lugar": [
+      "L12",
+      "L5"
+    ],
+    "boca": true,
+    "recortada": true,
+    "aprendidas": [
+      "muro",
+      "maldito"
+    ],
+    "esquirla": "Dos millones ochocientos setenta… joder, qué puta mierda esta torre… ¿contento yo? No sé por qué coño digo esto en voz alta, como un puto retrasado, pero la necesito hasta que me reviente el cráneo; no puedo parar... doscientos ochenta y tres.",
+    "signatura": "SMET-0141",
+    "palabras": 83,
+    "retrato": true
   }
 ]
