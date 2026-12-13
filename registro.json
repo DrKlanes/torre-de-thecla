@@ -4390,5 +4390,36 @@
     "signatura": "SMET-0141",
     "palabras": 83,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-13",
+    "palo": "B",
+    "carta": "B10",
+    "estado": "E23",
+    "modificador": "V1",
+    "prohibidas": [
+      "dedos",
+      "infierno",
+      "pesadilla"
+    ],
+    "violadas": null,
+    "senal": "clara",
+    "temperatura": 0.93,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P10",
+    "boca": true,
+    "feo": true,
+    "recortada": true,
+    "aprendidas": [
+      "dedos"
+    ],
+    "esquirla": "“No puedo respirar\", escupió sangre hasta quedarse sin aire. Disnea aguda... lo sé ya. Este hedor me corroe por dentro; a mí mismo al final… monstruos, gritó mi abuela en La Manga. Aquí son batas arrugadas: nada más.",
+    "signatura": "SMET-0142",
+    "palabras": 179,
+    "retrato": true
   }
 ]
