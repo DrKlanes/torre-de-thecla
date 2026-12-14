@@ -4421,5 +4421,39 @@
     "signatura": "SMET-0142",
     "palabras": 179,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-14",
+    "palo": "B",
+    "carta": "B23",
+    "estado": "E18",
+    "modificador": null,
+    "prohibidas": [
+      "maldito",
+      "dientes",
+      "eterno"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P3",
+    "lugar": [
+      "L9"
+    ],
+    "boca": true,
+    "recortada": true,
+    "aprendidas": [
+      "maldito",
+      "dientes"
+    ],
+    "esquirla": "No voy a ir más porque el barro les sale de la garganta antes que las palabras buenas… Me duelen los dedos por haberlos mirado demasiado tiempo cuando no volvieron al final; ya juro que sé dónde está el túnel debajo del jardín.",
+    "signatura": "SMET-0143",
+    "palabras": 264,
+    "retrato": false
   }
 ]
