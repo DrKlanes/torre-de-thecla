@@ -4455,5 +4455,35 @@
     "signatura": "SMET-0143",
     "palabras": 264,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-15",
+    "palo": "C",
+    "carta": "C27",
+    "estado": "E35",
+    "modificador": null,
+    "prohibidas": [
+      "sangre",
+      "dedos",
+      "vacío"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": true,
+    "aliento": "medio",
+    "puerta": "P2",
+    "recortada": true,
+    "aprendidas": [
+      "sangre",
+      "dedos"
+    ],
+    "esquirla": "37... madera cruje bajo lo que no tengo, risa húmeda en las paredes. Mapa roto dice recto, pero cada paso es promesa quebrada para quien me vio venir por última vez… ¿se acorta si hablo más rápido? No hay camino, solo grietas pintadas como salidas.",
+    "signatura": "SMET-0144",
+    "palabras": 192,
+    "retrato": false
   }
 ]
