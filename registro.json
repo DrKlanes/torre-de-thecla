@@ -4485,5 +4485,39 @@
     "signatura": "SMET-0144",
     "palabras": 192,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-16",
+    "palo": "B",
+    "carta": "B8",
+    "estado": "E5",
+    "modificador": "V3",
+    "prohibidas": [
+      "grito",
+      "luz",
+      "infierno"
+    ],
+    "violadas": [
+      "grito",
+      "luz"
+    ],
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T9"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P9",
+    "aprendidas": [
+      "grito",
+      "luz"
+    ],
+    "esquirla": "Los huecos gritan mi nombre… sin poder pronunciarlo bien; como un perro rabioso contra el ladrillo húmedo. La sangre sabe a óxido roto, eso es todo lo que tengo antes de dejar de ser quien eras, o creías ser. ¿Respirar? Ya no sirve para nada aquí.",
+    "signatura": "SMET-0145",
+    "palabras": 220,
+    "retrato": true
   }
 ]
