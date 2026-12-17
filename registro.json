@@ -4519,5 +4519,41 @@
     "signatura": "SMET-0145",
     "palabras": 220,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-17",
+    "palo": "A",
+    "carta": "A14",
+    "estado": "E48",
+    "modificador": null,
+    "prohibidas": [
+      "muro",
+      "aire",
+      "pesadilla"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P13",
+    "lugar": [
+      "L6"
+    ],
+    "aprendidas": [
+      "muro",
+      "aire"
+    ],
+    "corregidas": [
+      "muro",
+      "aire"
+    ],
+    "esquirla": "Raspa en seco la garganta mientras vibra el piso debajo con un sonido que no es voz ni sed. Los músculos ya se están cayendo a pedazos, como arena vieja… ¿quién sabe qué falta más: agua o algo vivo? Solo raspaduras de hueso antes del silencio final y la calma inmóvil.",
+    "signatura": "SMET-0146",
+    "palabras": 177,
+    "retrato": false
   }
 ]
