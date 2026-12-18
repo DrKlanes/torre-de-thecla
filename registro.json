@@ -4555,5 +4555,38 @@
     "signatura": "SMET-0146",
     "palabras": 177,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-18",
+    "palo": "A",
+    "carta": "A1",
+    "estado": "E25",
+    "modificador": "V12",
+    "prohibidas": [
+      "luz",
+      "sala",
+      "torre"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": true,
+    "aliento": "suspiro",
+    "puerta": "P7",
+    "recortada": true,
+    "aprendidas": [
+      "luz",
+      "sala"
+    ],
+    "corregidas": [
+      "luz"
+    ],
+    "esquirla": "Perdonad… meciéndome solo aquí horas o siglos. El tiempo deshilachándose en mis manos, el favor de Dios casi perdido. Juro por todos los santos que yo no fui quien hizo esto: temblaba demasiado para mover siquiera una piedra.",
+    "signatura": "SMET-0147",
+    "palabras": 73,
+    "retrato": true
   }
 ]
