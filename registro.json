@@ -4588,5 +4588,38 @@
     "signatura": "SMET-0147",
     "palabras": 73,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-19",
+    "palo": "B",
+    "carta": "B13",
+    "estado": "E44",
+    "modificador": null,
+    "prohibidas": [
+      "aire",
+      "piedra",
+      "vacío"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 1.93,
+    "eco": null,
+    "tuercas": [
+      "T12",
+      "T4"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P17",
+    "boca": true,
+    "aprendidas": [
+      "aire",
+      "piedra"
+    ],
+    "esquirla": "La pedrada fue suya al bajarla. Escupió sobre el cemento fresco gritando \"¡Apurado vas!\". El sepulturero confesó que ahí no olía a flores… solo tierra removida, más honesta que toda mierda bendita. No hay paz. Solo eso: grietas llenas de dulce asco.",
+    "signatura": "SMET-0148",
+    "palabras": 95,
+    "retrato": true
   }
 ]
