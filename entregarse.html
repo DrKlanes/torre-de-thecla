@@ -118,7 +118,7 @@
   }
   /* ley 1: las dos flechas y el boton comparten declaracion. Si mañana sube
      el cuerpo de una, suben las tres o no sube ninguna. */
-  .fl,#dado{
+  .fl,#dado,.z-salida{
     -webkit-appearance:none;appearance:none;background:none;border:0;cursor:pointer;
     font-family:'Courier New',monospace;font-size:var(--t-base);
     color:var(--frio);transition:color .35s ease, opacity .35s ease;
@@ -151,11 +151,14 @@
      en movil y se comia el suelo informativo de la ley 3. */
   .ct i em{font-style:normal;color:var(--apagado);font-size:var(--t-micro)}
 
-  #dado{
+  #dado,.z-salida{
     display:block;margin:1rem auto 0;padding:.6rem 1.2rem;
     letter-spacing:var(--k-rotulo);text-indent:var(--k-rotulo);
     min-height:46px;                            /* ley 6 otra vez */
   }
+  /* la salida de la puerta cerrada es un enlace: el cuerpo del dado, sin subrayar */
+  .z-salida{width:max-content;max-width:100%;text-decoration:none;line-height:1.9;margin-top:1.8rem}
+  .z-salida:hover,.z-salida:focus-visible{color:var(--texto);outline:none}
 
   /* ---- lo que la torre contesta ---- */
   .z-aviso{
@@ -404,7 +407,6 @@
   <p class="z-pie">
     <span id="quedan">&nbsp;</span>
     <span>El tinte lo pondrá la noche en que hables.</span>
-    <span>El espejo aún no da a ninguna parte.</span>
   </p>
 </main>
 
@@ -600,6 +602,10 @@ function tapiar(){
   var t = $("#tapia");
   t.textContent = TAPIA;
   t.hidden = false;
+  /* sin salida era un callejon: solo quedaba el boton de atras */
+  var s = el("a", "z-salida", "[ el archivo ]");
+  s.href = "index.html";
+  t.insertAdjacentElement("afterend", s);
   $("#marco").hidden = true;
   $("#mandos").hidden = true;
   document.querySelector(".z-pie").hidden = true;
@@ -611,7 +617,13 @@ function tapiar(){
    ocupar sin empujar los mandos bajo el pliegue. Entre 3 y 6. Se recalcula al
    girar el telefono o cambiar de ventana. */
 function calibrar(){
-  var caja = document.getElementById("zaguan"), dado = document.getElementById("dado");
+  var caja = document.getElementById("zaguan");
+  /* el suelo es lo ULTIMO que tiene que verse sin bajar: el boton de entrar si
+     ya esta colgado, y si no el dado. Sin ninguno de los dos ya se esta
+     contestando, y ahi el zoom lo manda abrirEntrega: no se toca (antes, al
+     girar el telefono, la cara volvia a crecer y el script caia con error). */
+  var suelo = document.getElementById("asiSoy") || document.getElementById("dado");
+  if(!suelo) return;
   var pad = parseFloat(getComputedStyle(caja).paddingLeft) || 0;
   var k = Math.min(6, Math.floor((caja.clientWidth - pad * 2) / MW));
   if(k < 3) k = 3;
@@ -620,7 +632,7 @@ function calibrar(){
      fuerza el recalculo, que es justo lo que hace falta. */
   while(k > 3){
     document.documentElement.style.setProperty("--zoom", k);
-    if(dado.getBoundingClientRect().bottom <= window.innerHeight) break;
+    if(suelo.getBoundingClientRect().bottom <= window.innerHeight) break;
     k--;
   }
   document.documentElement.style.setProperty("--zoom", k);
@@ -903,6 +915,9 @@ function cerrar(texto){
   caja.innerHTML = "";
   var d = el("div", "paso");
   d.appendChild(el("p", "q-torre", texto));
+  var s = el("a", "z-salida", "[ el archivo ]");
+  s.href = "index.html";
+  d.appendChild(s);
   caja.appendChild(d);
   $("#pasos").innerHTML = "";
 }
@@ -999,6 +1014,7 @@ R.listo(function(_atlas, censo){
       paso.textContent = "así me recordarán";
       $("#mandos").insertAdjacentElement("afterend", paso);
       paso.addEventListener("click", abrirEntrega);
+      calibrar();   /* el boton acaba de llegar: se vuelve a medir con el dentro */
     });
 
   /* teclado: izquierda y derecha mueven la banda enfocada; si no hay ninguna

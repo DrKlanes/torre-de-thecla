@@ -154,11 +154,17 @@
     ev.stopImmediatePropagation();
   }
 
-  function fuera(ev){ if(ev.target === caja) cerrar(); }
+  /* dos segundos de gracia: el hueco aparece mientras se desliza, y el gesto
+     que ya venia de camino no cuenta como respuesta */
+  var abiertoEn = 0;
+  function fuera(ev){
+    if(ev.target === caja && Date.now() - abiertoEn > 2000) cerrar();
+  }
 
   function abrir(){
     if(abierto) return;
     abierto = true;
+    abiertoEn = Date.now();
     focoPrevio = document.activeElement;
     caja.hidden = false;
     calibrarTorre();
