@@ -1,0 +1,52 @@
+# EL VIGIA DE FUERA (auditoria externa, 20 dic 2026)
+#
+# noches_perdidas() solo canta en el log del portatil: si el portatil muere,
+# se cuelga o se queda sin red, el unico que podria avisar es justo el que no
+# llego a arrancar. Este vigia vive en GitHub, no en el portatil.
+#
+# Cada manana mira la ultima entrada de registro.json (la liturgia escribe una
+# cada madrugada, publique o calle por el §8). Si no es de hoy, el trabajo
+# falla y GitHub manda un correo de "Run failed" a la cuenta duena del repo.
+# Una noche tardia (publicada despues de las 6) tambien hace saltar el aviso:
+# es correcto, esa manana la torre no habia hablado.
+#
+# Para probar que el correo llega: Actions > vigia > Run workflow > simular = true.
+name: vigia
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # 06:17 en Madrid en invierno, 07:17 en verano
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Simular una noche perdida (para comprobar que llega el correo)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: registro.json
+          sparse-checkout-cone-mode: false
+      - name: ¿Hablo la torre esta madrugada?
+        env:
+          SIMULAR: ${{ inputs.simular }}
+        run: |
+          ultima=$(jq -r '.[-1].noche // ""' registro.json | cut -c1-10)
+          hoy=$(TZ=Europe/Madrid date +%F)
+          echo "Ultima noche en el registro: ${ultima:-ninguna} | hoy en Madrid: $hoy"
+          if [ "$SIMULAR" = "true" ]; then
+            echo "::error::SIMULACRO: asi llegaria el aviso de una noche perdida."
+            exit 1
+          fi
+          if [ "$ultima" != "$hoy" ]; then
+            echo "::error::La torre no ha hablado esta madrugada (ultima noche: ${ultima:-ninguna}). Mira el portatil: Hermes, LM Studio, red."
+            exit 1
+          fi
+          echo "La torre hablo. Nada que contar."
