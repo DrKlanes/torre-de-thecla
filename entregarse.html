@@ -232,6 +232,8 @@
     margin-top:1.6rem;font-size:var(--t-micro);letter-spacing:var(--k-frase);
     color:var(--apagado);line-height:1.8;
   }
+  .q-nota a{color:var(--frio);text-underline-offset:.25em}
+  .q-nota a:hover,.q-nota a:focus-visible{color:var(--texto)}
   /* el campo libre */
   #libre{text-align:center;letter-spacing:.06em}
   #libre:focus{outline:none;border-color:hsl(var(--matiz), 34%, 46%);color:var(--texto)}
@@ -753,6 +755,16 @@ function pintarPaso(){
     d.appendChild(inp);
     var cuenta = el("p", "q-cuenta", BANCO.libre.max + " caracteres");
     d.appendChild(cuenta);
+    /* lo escrito se publica: se dice antes de entregar, no despues */
+    var aviso = el("p", "q-nota", "Lo que escribas aquí quedará a la vista, con la hora, en el archivo de la torre. Si un día quieres que se borre, escribe a la torre ");
+    var puerta = document.createElement("a");
+    puerta.href = "https://bsky.app/profile/torredethecla.bsky.social";
+    puerta.target = "_blank";
+    puerta.rel = "noopener";
+    puerta.textContent = "en Bluesky";
+    aviso.appendChild(puerta);
+    aviso.appendChild(document.createTextNode("."));
+    d.appendChild(aviso);
     var btn = el("button", "boton-lleno", "entregarme");
     btn.disabled = true;
     d.appendChild(btn);
