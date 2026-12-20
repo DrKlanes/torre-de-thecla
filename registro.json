@@ -4621,5 +4621,43 @@
     "signatura": "SMET-0148",
     "palabras": 95,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-20",
+    "palo": "B",
+    "carta": "B16",
+    "estado": "E27",
+    "modificador": "V20",
+    "prohibidas": [
+      "maldito",
+      "laberinto",
+      "sangre"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T4"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P1",
+    "lugar": [
+      "L6"
+    ],
+    "recortada": true,
+    "aprendidas": [
+      "maldito",
+      "laberinto"
+    ],
+    "corregidas": [
+      "sangre"
+    ],
+    "esquirla": "Siempre peor que metal sin enfriar, ni una reacción aunque me queme por dentro… Los susurros húmedos del subsuelo son todo lo que queda ahora; el cántico se arrastra: más cerca. No mido nada con verdad.",
+    "signatura": "SMET-0149",
+    "palabras": 135,
+    "retrato": true
   }
 ]
