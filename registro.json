@@ -4659,5 +4659,40 @@
     "signatura": "SMET-0149",
     "palabras": 135,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-21",
+    "palo": "A",
+    "carta": "A11",
+    "estado": "E2",
+    "modificador": "breve",
+    "prohibidas": [
+      "muerte",
+      "dedos",
+      "sombras"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P10",
+    "lugar": [
+      "L2"
+    ],
+    "feo": true,
+    "recortada": true,
+    "aprendidas": [
+      "muerte",
+      "dedos"
+    ],
+    "retoma_tics": true,
+    "esquirla": "…Te juro güey nunca voy a olvidarlo porque me juró el cabrón después de cagar encima y respirar ese olor húmedo que sale del piso. Como si un perro muerto lo hubieran enterrado en la baldosa debajo del lavabo. El goteo ya es sangre seca, ¿no?",
+    "signatura": "SMET-0150",
+    "palabras": 82,
+    "retrato": false
   }
 ]
