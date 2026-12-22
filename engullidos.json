@@ -42,6 +42,49 @@
       "engullido": "2026-10-25T12:38:06.574Z",
       "ventana": "2026-10-24",
       "recogido": "2026-10-26T03:34:03+01:00"
+    },
+    {
+      "carta": "Z2",
+      "signatura": "LTDT-5D5H6",
+      "linea": "Alguien que entró a comprobar si era verdad. Se rió primero y lo entendió después",
+      "carta_de": "plantilla",
+      "voz": "rápida y sarcástica; se ríe antes de sentir; se ríe a mitad de frase",
+      "rostro": {
+        "f": 0,
+        "m": 12,
+        "b": 5
+      },
+      "libre": "Colibrí",
+      "pide": "Di cómo te llamaban. Con eso basta.",
+      "respuestas": [
+        {
+          "pregunta": "puerta",
+          "texto": "Quería comprobar si era verdad"
+        },
+        {
+          "pregunta": "boca",
+          "texto": "Me reí"
+        },
+        {
+          "pregunta": "oido",
+          "texto": "Un bajo que venía de debajo del suelo"
+        },
+        {
+          "pregunta": "cuerpo",
+          "texto": "La nuca"
+        },
+        {
+          "pregunta": "bolsillo",
+          "texto": "Algo que me regalaron y llevo siempre, por si acaso"
+        },
+        {
+          "pregunta": "animo",
+          "texto": "Enfadado con alguien"
+        }
+      ],
+      "engullido": "2026-12-21T13:20:38.512Z",
+      "ventana": "2026-12-21",
+      "recogido": "2026-12-22T03:34:09+01:00"
     }
   ]
 }

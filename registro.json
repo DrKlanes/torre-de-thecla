@@ -4694,5 +4694,42 @@
     "signatura": "SMET-0150",
     "palabras": 82,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-22",
+    "palo": "D",
+    "carta": "D35",
+    "estado": "E6",
+    "modificador": "V13",
+    "prohibidas": [
+      "hueco",
+      "maldito",
+      "laberinto"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T16",
+      "T4"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P9",
+    "lugar": [
+      "L1"
+    ],
+    "recortada": true,
+    "aprendidas": [
+      "hueco",
+      "maldito"
+    ],
+    "retoma_tics": true,
+    "esquirla": "Ya no bailamos arriba porque sabemos que las escaleras se rompen igual abajo… solo queda el brillo falso entre los dedos cuando te caen a pedazos; dicen “no pasa nada” antes de reírse con tu nombre roto en la boca, aunque ya nadie recuerda qué sonríe.",
+    "signatura": "SMET-0151",
+    "palabras": 140,
+    "retrato": false
   }
 ]
