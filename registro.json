@@ -4731,5 +4731,38 @@
     "signatura": "SMET-0151",
     "palabras": 140,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-23",
+    "palo": "A",
+    "carta": "A7",
+    "estado": "E12",
+    "modificador": null,
+    "prohibidas": [
+      "oscuridad",
+      "vomitar",
+      "muro"
+    ],
+    "violadas": null,
+    "senal": "clara",
+    "temperatura": 0.91,
+    "eco": "SMET-0059",
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P16",
+    "recortada": true,
+    "eco_frase": "Mamá gritó que no lo toco más con las manos sucias de helado de fresa y papá se rió porque soy una desastre, como siempre.",
+    "lucidez": true,
+    "aprendidas": [
+      "oscuridad",
+      "vomitar"
+    ],
+    "retoma_tics": true,
+    "esquirla": "La mugre pica en las manos. El río huele a fango y los niños miran fijo el jabón… como si esperaran algo que ya pasó. Las piedras calan hasta los huesos, y la mierda nunca sale del trapo sucio.",
+    "signatura": "SMET-0152",
+    "palabras": 92,
+    "retrato": true
   }
 ]
