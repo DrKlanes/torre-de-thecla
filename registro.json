@@ -4764,5 +4764,40 @@
     "signatura": "SMET-0152",
     "palabras": 92,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-24",
+    "palo": "A",
+    "carta": "A15",
+    "estado": "E15",
+    "modificador": null,
+    "prohibidas": [
+      "grito",
+      "aire",
+      "dientes"
+    ],
+    "violadas": [
+      "aire"
+    ],
+    "senal": "turbia",
+    "temperatura": 1.62,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P4",
+    "lugar": [
+      "L8"
+    ],
+    "recortada": true,
+    "aprendidas": [
+      "grito",
+      "aire"
+    ],
+    "esquirla": "El perdón es una mentira para la piedra, ríe abajo, tu nombre ya no existe. Vomítate o te pudres pegado a esta nada con forma… No hay salida. Solo ecos rotos que duelen más si intentas salir.",
+    "signatura": "SMET-0153",
+    "palabras": 240,
+    "retrato": false
   }
 ]
