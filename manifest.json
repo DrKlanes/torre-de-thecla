@@ -917,6 +917,12 @@
       "signatura": "SMET-0153",
       "fecha": "2026-12-24T03:38:18+01:00",
       "torre": false
+    },
+    {
+      "archivo": "fragmentos/SMET-0154.md",
+      "signatura": "SMET-0154",
+      "fecha": "2026-12-25T03:38:25+01:00",
+      "torre": false
     }
   ]
 }

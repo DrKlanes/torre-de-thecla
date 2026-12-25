@@ -4799,5 +4799,48 @@
     "signatura": "SMET-0153",
     "palabras": 240,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-25",
+    "palo": "X",
+    "carta": "POLIZON",
+    "estado": "E13",
+    "modificador": null,
+    "prohibidas": [
+      "dedos",
+      "torre",
+      "podrido"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 2.45,
+    "eco": null,
+    "tuercas": [
+      "T9",
+      "T5",
+      "T19"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P3",
+    "lugar": [
+      "L7",
+      "L1"
+    ],
+    "recortada": true,
+    "voz_inventada": "aguja rota, seda silbante; susurra medidas exactas al aire mientras raspa su pulgar contra la madera",
+    "aprendidas": [
+      "dedos",
+      "torre"
+    ],
+    "corregidas": [
+      "dedos"
+    ],
+    "carta_inventada": "La costurera ciega que remendó con hilo quemado el vestido roto del verdugo antes de que volviera por ella",
+    "esquirla": "Suda la seda en tu muñón roto hasta que escuches el primer paso; ya sabes cómo suena la tela quemada cuando te muerden y sientes los barrotes afilados bajo las uñas… La única armadura que queda ahora eres tú mismo, mientras gritas mi nombre entre tus dedos ausentes.",
+    "signatura": "SMET-0154",
+    "palabras": 77,
+    "retrato": false
   }
 ]
