@@ -4842,5 +4842,40 @@
     "signatura": "SMET-0154",
     "palabras": 77,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-26",
+    "palo": "D",
+    "carta": "D11",
+    "estado": "E43",
+    "modificador": "V5",
+    "prohibidas": [
+      "aire",
+      "muro",
+      "laberinto"
+    ],
+    "violadas": [
+      "muro"
+    ],
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": [
+      "T8",
+      "T17"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P15",
+    "aprendidas": [
+      "aire",
+      "muro"
+    ],
+    "retoma_tics": true,
+    "esquirla": "La Torre come caras mientras la carne baja sola por mi boca; cada pastilla vacía me escupe más hueco, porque dentro ya no hay nadie gritando…",
+    "signatura": "SMET-0155",
+    "palabras": 163,
+    "retrato": false
   }
 ]
