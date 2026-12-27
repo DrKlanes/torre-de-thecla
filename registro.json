@@ -4877,5 +4877,41 @@
     "signatura": "SMET-0155",
     "palabras": 163,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-27",
+    "palo": "C",
+    "carta": "C11",
+    "estado": "E49",
+    "modificador": null,
+    "prohibidas": [
+      "grito",
+      "podrido",
+      "piedra"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 1.99,
+    "eco": null,
+    "tuercas": [
+      "T13",
+      "T5",
+      "T6"
+    ],
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P7",
+    "aprendidas": [
+      "grito",
+      "podrido"
+    ],
+    "corregidas": [
+      "piedra"
+    ],
+    "esquirla": "Aire sucio sube… el zumbido taladra los huesos. No hubo salida; solo este hueco donde cada latido se pudre antes de sonar. Falta poco para que ya nadie recuerde quién estaba aquí cuando empezó a romperse: ni siquiera yo lo haré bien.",
+    "signatura": "SMET-0156",
+    "palabras": 162,
+    "retrato": false
   }
 ]
