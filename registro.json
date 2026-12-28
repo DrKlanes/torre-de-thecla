@@ -4913,5 +4913,37 @@
     "signatura": "SMET-0156",
     "palabras": 162,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-28",
+    "palo": "C",
+    "carta": "C6",
+    "estado": "E47",
+    "modificador": "V15",
+    "prohibidas": [
+      "torre",
+      "huesos",
+      "oscuridad"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P18",
+    "boca": true,
+    "feo": true,
+    "recortada": true,
+    "aprendidas": [
+      "torre",
+      "huesos"
+    ],
+    "esquirla": "Quince más uno para los olvidados en la escalera rota. Abrigos con hedor a miedo dulce. Juro que sentía ese tacto hace tres meses… Todos igual, pidiendo un lugar seguro contra esta jaula. Mierda. Solo eso: mierda y olor viejo de lo perdido.",
+    "signatura": "SMET-0157",
+    "palabras": 112,
+    "retrato": false
   }
 ]
