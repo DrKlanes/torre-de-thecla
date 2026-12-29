@@ -4945,5 +4945,43 @@
     "signatura": "SMET-0157",
     "palabras": 112,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-29",
+    "palo": "B",
+    "carta": "B5",
+    "estado": "E51",
+    "modificador": null,
+    "prohibidas": [
+      "gusanos",
+      "vacío",
+      "escupir"
+    ],
+    "violadas": [
+      "vacío"
+    ],
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "corto",
+    "puerta": "P2",
+    "lugar": [
+      "L3",
+      "L8"
+    ],
+    "feo": true,
+    "recortada": true,
+    "aprendidas": [
+      "gusanos",
+      "vacío"
+    ],
+    "retoma_tics": true,
+    "esquirla": "Cuarenta y seis jodidos en meses. Música no llega aquí, solo golpeteos secos detrás… aunque juraras que iba vacío el asiento. La puta culpa es tuya si pienso tanto: joder.",
+    "signatura": "SMET-0158",
+    "palabras": 137,
+    "retrato": false
   }
 ]

@@ -423,5 +423,13 @@
     "desde": "SMET-0152",
     "senal": "clara"
   },
-  "A15": null
+  "A15": null,
+  "B5": {
+    "f": 0,
+    "m": 12,
+    "b": 1,
+    "v": -1,
+    "desde": "SMET-0158",
+    "senal": "abisal"
+  }
 }
