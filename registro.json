@@ -4983,5 +4983,41 @@
     "signatura": "SMET-0158",
     "palabras": 137,
     "retrato": false
+  },
+  {
+    "noche": "2026-12-30",
+    "palo": "A",
+    "carta": "A8",
+    "estado": "E35",
+    "modificador": null,
+    "prohibidas": [
+      "huesos",
+      "podrido",
+      "hueco"
+    ],
+    "violadas": null,
+    "senal": "clara",
+    "temperatura": 1.11,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": true,
+    "aliento": "suspiro",
+    "puerta": "P12",
+    "lugar": [
+      "L12"
+    ],
+    "feo": true,
+    "recortada": true,
+    "lucidez": true,
+    "aprendidas": [
+      "huesos",
+      "podrido"
+    ],
+    "retoma_tics": true,
+    "esquirla": "No me acuerdo del mapa… pero sé que estaba ahí pegado al cráneo. Frío en los dedos; las manos son ramas secas a punto de romperse. Puta agua cayendo desde dentro, como si la torre se derritiera y tú eres la primera gota antes de hundirte. Toqué las campanas, de verdad.",
+    "signatura": "SMET-0159",
+    "palabras": 94,
+    "retrato": true
   }
 ]
