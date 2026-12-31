@@ -5019,5 +5019,37 @@
     "signatura": "SMET-0159",
     "palabras": 94,
     "retrato": true
+  },
+  {
+    "noche": "2026-12-31",
+    "palo": "A",
+    "carta": "A35",
+    "estado": "E40",
+    "modificador": null,
+    "prohibidas": [
+      "grito",
+      "vacío",
+      "eterno"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "largo",
+    "puerta": "P9",
+    "feo": true,
+    "corte": true,
+    "aprendidas": [
+      "grito",
+      "vacío"
+    ],
+    "retoma_tics": true,
+    "esquirla": "Los guantes pegajosos huelen a dentadura podrida en mi mano; el hielo roto bajo la uña sucia vibra, clavándome las agallas con un clavo oxidado justo antes del derrame. Ya no siento casi nada salvo eso: frío metálico y vibración lenta como una herida abierta.",
+    "signatura": "SMET-0160",
+    "palabras": 153,
+    "retrato": false
   }
 ]
