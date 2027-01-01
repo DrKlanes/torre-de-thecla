@@ -5051,5 +5051,38 @@
     "signatura": "SMET-0160",
     "palabras": 153,
     "retrato": false
+  },
+  {
+    "noche": "2027-01-01",
+    "palo": "C",
+    "carta": "C15",
+    "estado": "E31",
+    "modificador": "V17",
+    "prohibidas": [
+      "cráneo",
+      "dientes",
+      "hueco"
+    ],
+    "violadas": null,
+    "senal": "abisal",
+    "temperatura": 100.0,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "medio",
+    "puerta": "P4",
+    "lugar": [
+      "L5"
+    ],
+    "aprendidas": [
+      "cráneo",
+      "dientes"
+    ],
+    "retoma_tics": true,
+    "esquirla": "Muévanse antes de que les haga poner tetas en la boca. Ya sé cómo va esto… Vomitan billetes, otro golpea hasta sangrar con los dedos. Olor a sangre fresca entre humedad: si vas fino te reviento todo. No quiero hielo.",
+    "signatura": "SMET-0161",
+    "palabras": 163,
+    "retrato": false
   }
 ]
