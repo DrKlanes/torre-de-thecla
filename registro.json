@@ -5084,5 +5084,39 @@
     "signatura": "SMET-0161",
     "palabras": 163,
     "retrato": false
+  },
+  {
+    "noche": "2027-01-02",
+    "palo": "A",
+    "carta": "A5",
+    "estado": "E28",
+    "modificador": "breve",
+    "prohibidas": [
+      "sangre",
+      "vacío",
+      "maldito"
+    ],
+    "violadas": null,
+    "senal": "turbia",
+    "temperatura": 2.11,
+    "eco": null,
+    "tuercas": null,
+    "reintentos": 0,
+    "membrana": null,
+    "aliento": "suspiro",
+    "puerta": "P15",
+    "lugar": [
+      "L6"
+    ],
+    "corte": true,
+    "aprendidas": [
+      "sangre",
+      "vacío"
+    ],
+    "retoma_tics": true,
+    "esquirla": "Las botas pesan cemento, días aquí… o eso creo. La luz sucia y la mierda a pólvora saben igual que la última trinchera. No sé qué guerra es, sigo dando partes a un fantasma. Y ya no quiero mirarme: cada día soy más el cadáver.",
+    "signatura": "SMET-0162",
+    "palabras": 56,
+    "retrato": true
   }
 ]
